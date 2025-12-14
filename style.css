@@ -1,0 +1,111 @@
+/*  Background Halaman */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background: #1E1F24; /* abu gelap */
+    color: #E5E7EB; /* teks abu terang */
+}
+
+/* Form Input */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0 15px 0;
+    border-radius: 8px;
+    background: #2A2C31; /* abu gelap */
+    border: 1px solid #3B3D44;
+    font-size: 14px;
+    color: #F1F5F9; /* teks input */
+}
+
+input:focus, textarea:focus {
+    border-color: #3B82F6;
+    outline: none;
+    box-shadow: 0 0 6px rgba(59,130,246,0.4);
+}
+
+/* Tombol Simpan & Update */
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: 0.2s;
+}
+
+/* Simpan  */
+button[name="save"] {
+    background: #3B82F6;
+}
+
+button[name="save"]:hover {
+    background: #2563EB;
+}
+
+/* Update  */
+button[name="update"] {
+    background: #3B82F6;
+}
+
+button[name="update"]:hover {
+    background: #2563EB;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: #2A2C31;       /* abu gelap tabel */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* Header Tabel */
+th {
+    background: #3B3D44; /* abu medium */
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    color: #E5E7EB;
+}
+
+/* Isi Tabel */
+td {
+    padding: 12px;
+    border-bottom: 1px solid #3B3D44;
+    color: #E2E2E2;
+    background: #2A2C31;
+}
+
+/* Baris selang-seling */
+tr:nth-child(even) td {
+    background: #242529; /* sedikit lebih gelap */
+}
+
+/* Link aksi Edit/Delete */
+a {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+}
+
+/* Edit */
+a[href*="edit"] {
+    background: #3B82F6;
+}
+
+/* Delete */
+a[href*="delete"] {
+    background: #EF4444;
+}
+
+a:hover {
+    opacity: 0.7;
+}
